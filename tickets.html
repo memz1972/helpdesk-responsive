@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Desk - Ver Tickets</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Estilos específicos de la tabla para que se vea limpia */
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; background: white; }
+        th, td { padding: 12px; text-align: left; border-bottom: 1px solid #ddd; }
+        th { background-color: #2c3e50; color: white; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Help Desk - Sistema de Incidentes</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="reportar.html">Reportar Incidente</a></li>
+            <li><a href="tickets.html" style="text-decoration: underline;">Ver Tickets</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h2>Historial de Tickets</h2>
+        <p>A continuación se muestran los incidentes registrados en la plataforma:</p>
+        
+        <div style="overflow-x: auto; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Asunto</th>
+                        <th>Estado</th>
+                        <th>Prioridad</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>#001</td>
+                        <td>Fallo de conexión a la red interna</td>
+                        <td><span style="background: #ffcccc; color: #cc0000; padding: 3px 8px; border-radius: 4px; font-size: 0.9rem; font-weight: bold;">Abierto</span></td>
+                        <td>Alta</td>
+                    </tr>
+                    <tr>
+                        <td>#002</td>
+                        <td>Actualización de software requerida</td>
+                        <td><span style="background: #ffe5cc; color: #b35900; padding: 3px 8px; border-radius: 4px; font-size: 0.9rem; font-weight: bold;">En Progreso</span></td>
+                        <td>Media</td>
+                    </tr>
+                    <tr>
+                        <td>#003</td>
+                        <td>Problema con la impresora del piso 2</td>
+                        <td><span style="background: #ccffcc; color: #006600; padding: 3px 8px; border-radius: 4px; font-size: 0.9rem; font-weight: bold;">Resuelto</span></td>
+                        <td>Baja</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+</body>
+</html>
